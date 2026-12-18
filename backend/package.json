@@ -1,0 +1,18 @@
+{
+  "name": "website-ai-auditor-backend",
+  "version": "1.0.0",
+  "description": "Standalone Node.js backend for Website AI Auditor (SEO, AEO, GEO, Performance & Keyword Intelligence)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "dotenv": "^18.0.1",
+    "express": "^5.2.1",
+    "xml2js": "^0.6.2",
+    "zod": "^4.6.5"
+  }
+}
